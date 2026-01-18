@@ -1,0 +1,4 @@
+com.example.websocketclient.test.app-androidTest-0 D:\develop\websocket-android\app\build\generated\res\resValues\androidTest\debug
+com.example.websocketclient.test.app-mergeDebugAndroidTestResources-1 D:\develop\websocket-android\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.example.websocketclient.test.app-mergeDebugAndroidTestResources-2 D:\develop\websocket-android\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.example.websocketclient.test.app-merged_res-3 D:\develop\websocket-android\app\build\intermediates\merged_res\debugAndroidTest
